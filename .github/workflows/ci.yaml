@@ -23,7 +23,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Install baton
-        uses: conductorone/github-workflows/actions/get-baton@v2
+        uses: conductorone/github-workflows/actions/get-baton@v4
       - name: Build baton-okta-ciam
         run: go build ./cmd/baton-okta-ciam
       - name: Run baton-okta-ciam
